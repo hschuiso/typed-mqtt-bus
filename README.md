@@ -5,6 +5,13 @@
 Typed publish/subscribe over MQTT for asyncio applications. Topics are declared once, together with
 the pydantic model they carry, and the type checker follows them all the way to the subscriber.
 
+![examples/sensors.py running against Mosquitto next to the raw broker traffic](docs/demo.gif)
+
+On the left is everything that crosses the broker. On the right,
+[`examples/sensors.py`](examples/sensors.py) simulates sensors on two production lines, turns
+readings above 80 C into alerts and prints only the alerts of the `north` line: the topic
+parameters are matched on the broker side and every payload arrives as a validated pydantic model.
+
 ```python
 from pydantic import BaseModel
 
