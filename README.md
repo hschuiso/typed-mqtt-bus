@@ -1,6 +1,6 @@
 # typed-mqtt-bus
 
-[![ci](https://github.com/RobinChiHsu/typed-mqtt-bus/actions/workflows/ci.yml/badge.svg)](https://github.com/RobinChiHsu/typed-mqtt-bus/actions/workflows/ci.yml)
+[![ci](https://github.com/hschuiso/typed-mqtt-bus/actions/workflows/ci.yml/badge.svg)](https://github.com/hschuiso/typed-mqtt-bus/actions/workflows/ci.yml)
 
 Typed publish/subscribe over MQTT for asyncio applications. Topics are declared once, together with
 the pydantic model they carry, and the type checker follows them all the way to the subscriber.
